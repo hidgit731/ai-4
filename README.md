@@ -23,6 +23,7 @@ Mock API с операциями:
 - POST /entities: создать сущность (принимает {"name": str, "state": str})
 - GET /entities/{id}: получить сущность по ID
 - PUT /entities/{id}: обновить состояние сущности (принимает {"state": str})
+- DELETE /entities/{id}: удалить сущность по ID
 - GET /entities: получить список сущностей
 
 ## Контракт ответа агента

@@ -35,6 +35,13 @@ def update_entity_state(entity_id: int, update: EntityUpdate):
     entities[entity_id]["state"] = update.state
     return entities[entity_id]
 
+@app.delete("/entities/{entity_id}")
+def delete_entity(entity_id: int):
+    if entity_id not in entities:
+        raise HTTPException(status_code=404, detail="Entity not found")
+    deleted_entity = entities.pop(entity_id)
+    return {"message": "Entity deleted", "entity": deleted_entity}
+
 @app.get("/entities")
 def get_entities_list():
     return list(entities.values())
