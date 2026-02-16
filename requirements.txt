@@ -1,1 +1,8 @@
-
+langgraph
+langchain
+langchain-ollama
+uv
+fastapi
+uvicorn
+requests
+python-dotenv
