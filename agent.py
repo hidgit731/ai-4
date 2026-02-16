@@ -1,4 +1,4 @@
-from langgraph import create_react_agent
+from langgraph.prebuilt import create_react_agent
 from langchain_ollama import ChatOllama
 from tools.api_tool import create_entity, get_entity, update_entity_state, get_entities_list
 import os
